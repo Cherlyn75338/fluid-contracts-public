@@ -1,0 +1,17 @@
+{
+  "lib/erc4626-tests": {
+    "rev": "8b1d7c2ac248c33c3506b1bff8321758943c5e11"
+  },
+  "lib/forge-std": {
+    "rev": "07263d193d621c4b2b0ce8b4d54af58f6957d97d"
+  },
+  "lib/openzeppelin-contracts": {
+    "rev": "d00acef4059807535af0bd0dd0ddf619747a044b"
+  },
+  "lib/openzeppelin-contracts-upgradeable": {
+    "rev": "f6c4c9c4ec601665ca74d2c9dddf547fc425658c"
+  },
+  "lib/solmate": {
+    "rev": "b5c9aedc24577ede91d8974323ac7a9d7f88ecbd"
+  }
+}
